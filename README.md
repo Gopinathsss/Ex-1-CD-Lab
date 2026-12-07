@@ -80,8 +80,8 @@ int main() {
 # OUTPUT
 <img width="582" height="387" alt="Screenshot 2026-12-07 102449" src="https://github.com/user-attachments/assets/0db82aa3-8956-48b5-8ef9-3abbb4423e54" />
 
+<img width="680" height="443" alt="Screenshot 2026-12-07 104429" src="https://github.com/user-attachments/assets/21ba7fc5-b451-43db-80a3-fc1859e2b26f" />
 
-<img width="1554" height="1012" alt="Terminal Symbol Table Search Result" src="https://github.com/user-attachments/assets/8f554d5d-05e8-4af8-b508-5eacb36795ec" />
 
 
 # RESULT
